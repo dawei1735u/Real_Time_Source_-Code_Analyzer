@@ -6,7 +6,7 @@ How to run?
 
 STEP 01- Create a conda environment after opening the repository
 
-conda create -n 1lmapp python=3.10 -y
+conda create -n llmapp python=3.10 -y
 
 conda activate 1lmapp
 
